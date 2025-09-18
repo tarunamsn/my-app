@@ -53,11 +53,19 @@ export default function Dashboard() {
                   mb-4"
         >
         <h2 className="mb-0">Comments Dashboard</h2>
-        <div className="d-flex flex-column flex-md-row gap-2 w-100 w-md-auto">
-          <Link href="/newComment" className="btn btn-success w-100 w-md-auto">
+        <div className="custom-button-container
+                        w-100
+                        d-grid
+                        gap-2
+                        d-md-flex
+                        justify-content-md-end
+                        align-items-md-start"
+                        style={{ minHeight: '50px' }}
+                        >
+          <Link href="/newComment" className="btn btn-success flex-grow-1 flex-md-grow-0">
             + New Comment
           </Link>
-          <button className="btn btn-outline-danger w-100 w-md-auto" onClick={handleLogout}>
+          <button className="btn btn-outline-danger flex-grow-1 flex-md-grow-0" onClick={handleLogout}>
             Logout
           </button>
         </div>

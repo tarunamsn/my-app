@@ -1,3 +1,7 @@
+.search-box-wrapper {
+  width: 100%;
+}
+
 @media (min-width: 768px) {
   h2 {
     font-size: 2rem;
@@ -5,6 +9,18 @@
   .btn {
     font-size: 1rem;
     padding: 0.5rem 1.5rem;
+  }
+  .search-box-wrapper {
+    width: 250px;
+    margin-left: auto;
+  }
+  .custom-button-container {
+    display: flex !important;
+    justify-content: flex-end !important;
+    align-items: flex-start !important;
+  }
+  .custom-button-container > .btn {
+    flex-grow: 0 !important;
   }
 }
 
@@ -15,8 +31,5 @@
   .btn {
     font-size: 0.9rem;
     padding: 0.5rem 1rem;
-  }
-  .btn.w-md-auto {
-    width: auto !important;
   }
 }

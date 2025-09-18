@@ -40,16 +40,15 @@ export const CommentTable: React.FC<Props> = ({ comments, onDelete, onSearch }) 
   return (
     <div className="card">
       <div className="d-flex justify-content-between mb-3">
-        <h6> </h6>
-        <span className="p-input-icon-left w-100 w-md-auto">
+        <div className="search-box-wrapper p-input-icon-left w-md-auto">
           <i className="pi pi-search" />
           <InputText
             value={globalFilter}
             onChange={handleGlobalFilterChange}
             placeholder="   Search..."
-            className="w-100 w-md-auto"
+            className="w-100"
           />
-        </span>
+        </div>
       </div>
 
       <DataTable
